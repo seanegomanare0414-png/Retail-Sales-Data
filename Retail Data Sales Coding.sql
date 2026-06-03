@@ -4,7 +4,7 @@ USE brightlearn.data;
 -- COMMAND ----------
 
 --Calculate the Totals sales amount for all transactions
-SELECT ('Total Amount') As `Total Transact`
+SELECT SUM(`Total Amount`) As `Total Transact`
 FROM brightlearn.data.retail_sales_dataset;
 
 
@@ -49,7 +49,7 @@ WHERE Age > 40;
 --Display all electronic sales transactions
 SELECT*
 FROM retail_sales_dataset
-WHERE `Product Category`= 'Electricity';
+WHERE `Product Category`= 'Electronics';
 
 
 
